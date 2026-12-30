@@ -1,6 +1,6 @@
 # 📝 Task Manager App
 
-A simple and clean desktop Task Manager built using Python and Tkinter.
+A simple and clean desktop Task Manager built using Python and Tkinter build for learning purposes.
 
 ## 🚀 Features
 - Add, edit, and delete tasks
